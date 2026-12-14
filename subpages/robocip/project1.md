@@ -1,6 +1,5 @@
 ---
-layout: default
-title: project1
+layout: robocip
 permalink: /subpages/robocip/project1/
 ---
 
