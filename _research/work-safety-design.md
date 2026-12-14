@@ -18,7 +18,8 @@ featured: false
 - [構想図やCAD、質問への回答に基づくリスク抽出と対策検討の支援]({{ '/subpages/robocip/project1/' | relative_url }})
 - [ワークの滑りや回転を考慮したグリッパ・アタッチメント設計の支援]({{ '/subpages/robocip/project2/' | relative_url }})
 - [周囲環境への接近検知や操作ガイドによる遠隔介入の支援]({{ '/subpages/robocip/project3/' | relative_url }})
-- [シミュレーションやデジタルツインを活用した設計・操作環境]({{ '/subpages/robocip/project4/' | relative_url }})
+- シミュレーションやデジタルツインを活用した設計・操作環境
 
 ## 活用を想定する場面
 構想段階でのリスク確認、ワークを把持する機構の選定、導入後の遠隔介入などを想定しています。ツールが示す情報は、設計者・評価者による検討と判断を支援するものです。
+<br>
